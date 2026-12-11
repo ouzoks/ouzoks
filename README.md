@@ -1,19 +1,23 @@
-## Hi 👋 I'm Oğuz
+# Hi, I’m Oğuz 👋
 
-I'm a frontend-focused Fullstack developer with strong confidence in React (JavaScript, TypeScript),
-and experience working on backend projects using .NET.
+I’m an **IFS Cloud Developer** working on ERP customizations, screen and report development, data integrations, and deployment troubleshooting. I also build web interfaces with React and TypeScript and have backend experience with .NET and REST APIs.
 
-### What I’m confident in
-- ⚛️ Frontend development with React
-- 🎨 Building clean, structured UI components (experienced with MUI, Tailwind CSS in projects)
-- 🧠 Understanding and integrating AI-assisted code responsibly
+## What I work on
 
-### What I have experience with
-- 🔧 Backend development through workflows  
-  (familiar with REST APIs, controllers, and data flow in .NET)
-- 📊 Academic NLP & sentiment analysis projects
-- 📄 Working with structured documentation and project-based development
+- **ERP customizations** — Developing and customizing IFS Cloud screens and reports, and adapting workflows to business requirements.
+- **Data integrations** — Connecting pricing data to ERP workflows and validating how it flows between screens.
+- **Builds and deployments** — Investigating build and delivery logs, troubleshooting environment issues, and verifying changes before release.
 
-### How I work
-I use AI as a support tool, not a replacement for understanding.  
-All final decisions and integrations are reviewed and validated by me.
+## Technical skills
+
+- **ERP** — IFS Cloud, IFS Build Place
+- **Frontend** — React, TypeScript, JavaScript, Tailwind CSS, Material UI
+- **Backend & data** — .NET, REST APIs, Supabase, PostgreSQL
+
+I’ve also worked on an internal AI knowledge assistant and academic NLP projects focused on sentiment analysis.
+
+## Selected projects
+
+- [Personal Portfolio](https://www.ouzoks.com/)
+- [Mumak DT](https://www.mumakdt.com/)
+- [RusTurk Club](https://www.rusturkclub.com/)
