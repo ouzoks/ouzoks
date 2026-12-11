@@ -1,6 +1,6 @@
 # Hi, I’m Oğuz 👋
 
-I’m an **IFS Cloud Developer** working on ERP customizations, screen and report development, data integrations, and deployment troubleshooting. I also build web interfaces with React and TypeScript and have backend experience with .NET and REST APIs.
+I’m an **IFS Developer** working on ERP customizations, screen and report development, data integrations, and deployment troubleshooting. I also build web interfaces with React and TypeScript and have backend experience with .NET and REST APIs.
 
 ## What I work on
 
